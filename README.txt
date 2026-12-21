@@ -1,0 +1,3 @@
+DIGESTIVE DIARY - INSTALLABLE WEB APP
+
+Upload all files in this ZIP (except this README) to a static HTTPS host, such as GitHub Pages. Keep them in the same directory. Open the resulting HTTPS URL on your phone. Android Chrome: menu > Add to Home screen / Install app (wording varies). iPhone Safari: Share > Add to Home Screen. After first online load, the service worker caches the app for offline access. Hosting serves only app files; diary entries remain in the browser local storage and are never uploaded by this app. Use Export & guide > Download JSON to back up regularly or transfer data between browsers. Import backup restores entries. No background notifications; follow-ups are shown in the app. No APK included.
